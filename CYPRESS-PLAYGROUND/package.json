@@ -1,0 +1,13 @@
+{
+  "name": "cypress-playground",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cypress:smoke-electron": "npx cypress run --spec 'cypress/e2e/firstTest.cy.js' --browser electron",
+    "cypress:smoke-chrome": "npx cypress run --spec 'cypress/e2e/firstTest.cy.js' --browser chrome",
+    "cypress:smoke-all": "npm run cypress:smoke-electron & npm run cypress:smoke-chrome"
+  },
+  "devDependencies": {
+    "cypress": "^15.6.0",
+    "cypress-iframe": "^1.0.1"
+  }
+}

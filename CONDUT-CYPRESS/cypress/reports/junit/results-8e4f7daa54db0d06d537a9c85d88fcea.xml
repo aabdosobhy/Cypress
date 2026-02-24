@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="6.519" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2025-12-26T22:13:13" tests="1" file="cypress/e2e/workingWithAPIs.cy.js" time="6.515" failures="0">
+    <testcase name="modify api response" time="6.421" classname="modify api response">
+    </testcase>
+  </testsuite>
+</testsuites>
